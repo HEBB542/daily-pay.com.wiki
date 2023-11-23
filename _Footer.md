@@ -1,0 +1,1 @@
+https://github.com/HEBB542/daily-pay.com.wiki.git,make in your payment in this account 2120246076 uba bank 2120246076,payment one time,and forward in or account for your reward
